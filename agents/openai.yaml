@@ -1,0 +1,4 @@
+interface:
+  display_name: "专业剧本评分与AI制作风险顾问"
+  short_description: "先确认创作意图，再评故事、AI制作可行性与中国大陆内容风险"
+  default_prompt: "使用 $script-score-agent 阅读我的剧本，确认评审基准后评分，并补充AI制作上限与中国大陆内容风险。"
